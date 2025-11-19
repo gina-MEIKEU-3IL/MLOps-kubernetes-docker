@@ -84,4 +84,4 @@ Ce projet représente un cas pratique complet d’orchestration d’une architec
 ---
 
 ## 📚 Auteurs
-- Beyonce TSAGUA - Étudiant en Big data et IA 
+- MEIKEU TSAGA Gina
